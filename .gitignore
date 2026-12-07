@@ -1,0 +1,21 @@
+# dados brutos da ANP (grandes, baixados a cada execução)
+dados/brutos/
+*.parcial
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# segredos nunca entram no repositório
+.env
+.env.*
+*.pem
+*.key
+
+# sistema
+.DS_Store
+.vercel

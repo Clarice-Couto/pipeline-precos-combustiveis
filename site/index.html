@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Preço dos combustíveis no Brasil · painel semanal</title>
+  <meta name="description" content="Preço médio da gasolina, etanol, diesel, GNV e GLP no Brasil, atualizado toda semana a partir dos dados abertos da ANP.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topo">
+    <div class="conteudo">
+      <p class="selo">Dados abertos da ANP · atualizado toda semana</p>
+      <h1>Quanto custa abastecer no Brasil</h1>
+      <p class="sub">Preço médio de venda ao consumidor, calculado a partir de milhares de postos visitados pela ANP. Coleta, limpeza e validação rodam sozinhas, sem ninguém mexer.</p>
+      <p class="meta" id="meta">Carregando dados…</p>
+    </div>
+  </header>
+
+  <main class="conteudo">
+    <section aria-labelledby="t-resumo">
+      <h2 id="t-resumo" class="oculto">Resumo da semana</h2>
+      <div class="cartoes" id="cartoes"></div>
+    </section>
+
+    <section class="painel" aria-labelledby="t-serie">
+      <div class="painel-topo">
+        <div>
+          <h2 id="t-serie">Evolução semanal</h2>
+          <p class="legenda">Média nacional, últimas 52 semanas</p>
+        </div>
+        <div class="abas" role="tablist" id="abas"></div>
+      </div>
+      <div id="grafico" class="grafico" role="img" aria-label="Gráfico de linha do preço médio semanal"></div>
+    </section>
+
+    <div class="duas-colunas">
+      <section class="painel" aria-labelledby="t-uf">
+        <h2 id="t-uf">Por estado</h2>
+        <p class="legenda" id="legenda-uf">Média do último mês</p>
+        <div id="barras-uf" class="barras"></div>
+      </section>
+
+      <section class="painel" aria-labelledby="t-mun">
+        <h2 id="t-mun">Gasolina por cidade</h2>
+        <p class="legenda">Último mês, cidades com 5 postos ou mais</p>
+        <div class="alternar" role="group" aria-label="Ordenação">
+          <button type="button" class="ativo" data-ordem="mais_caros">Mais cara</button>
+          <button type="button" data-ordem="mais_baratos">Mais barata</button>
+        </div>
+        <table class="tabela" id="tabela-mun">
+          <thead><tr><th>#</th><th>Cidade</th><th class="num">Postos</th><th class="num">Preço</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </section>
+    </div>
+
+    <section class="painel" aria-labelledby="t-qual">
+      <h2 id="t-qual">Qualidade dos dados</h2>
+      <p class="legenda">Antes de entrar no painel, cada arquivo passa por regras de validação. Se descartar mais de 5% das linhas, nada é publicado.</p>
+      <table class="tabela" id="tabela-qual">
+        <thead><tr><th>Arquivo</th><th class="num">Linhas lidas</th><th class="num">Aprovadas</th><th class="num">Descartadas</th><th>Status</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="painel como" aria-labelledby="t-como">
+      <h2 id="t-como">Como funciona</h2>
+      <ol class="etapas">
+        <li><strong>Descobre</strong><span>Lê a página da ANP e acha os arquivos do mês, mesmo quando o nome muda.</span></li>
+        <li><strong>Baixa</strong><span>Só de www.gov.br, por HTTPS, com limite de tamanho.</span></li>
+        <li><strong>Limpa</strong><span>Padroniza colunas, números com vírgula, datas e CNPJ.</span></li>
+        <li><strong>Valida</strong><span>Preço implausível, duplicado, data futura, estado inválido.</span></li>
+        <li><strong>Publica</strong><span>Gera os resumos e este painel. Toda segunda, pelo GitHub Actions.</span></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="rodape conteudo">
+    <p>Fonte: <a href="https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/serie-historica-de-precos-de-combustiveis" rel="noopener noreferrer">ANP, Levantamento de Preços de Combustíveis</a>. Projeto de portfólio de <a href="https://github.com/clarice-couto/pipeline-precos-combustiveis" rel="noopener noreferrer">Clarice Couto</a>, código aberto.</p>
+  </footer>
+</body>
+</html>
