@@ -1,0 +1,2484 @@
+{
+ "gerado_em": "2026-12-15T09:23:41+00:00",
+ "periodo": {
+  "inicio": "2025-12-29",
+  "fim": "2026-07-27",
+  "ultimo_mes": "2026-07"
+ },
+ "totais": {
+  "coletas": 420288,
+  "municipios": 418
+ },
+ "resumo": [
+  {
+   "produto": "GASOLINA",
+   "unidade": "R$/litro",
+   "preco": 6.605,
+   "variacao_semana": 0.0003,
+   "semana": "2026-07-27",
+   "uf_mais_barata": "DF",
+   "uf_mais_cara": "RR"
+  },
+  {
+   "produto": "ETANOL",
+   "unidade": "R$/litro",
+   "preco": 4.303,
+   "variacao_semana": -0.0062,
+   "semana": "2026-07-27",
+   "uf_mais_barata": "MT",
+   "uf_mais_cara": "AP"
+  },
+  {
+   "produto": "DIESEL S10",
+   "unidade": "R$/litro",
+   "preco": 6.988,
+   "variacao_semana": -0.0014,
+   "semana": "2026-07-27",
+   "uf_mais_barata": "RS",
+   "uf_mais_cara": "AC"
+  },
+  {
+   "produto": "GNV",
+   "unidade": "R$/m³",
+   "preco": 4.786,
+   "variacao_semana": 0.0133,
+   "semana": "2026-07-27",
+   "uf_mais_barata": "MT",
+   "uf_mais_cara": "CE"
+  },
+  {
+   "produto": "GLP",
+   "unidade": "R$/botijão 13 kg",
+   "preco": 116.732,
+   "variacao_semana": 0.0097,
+   "semana": "2026-06-29",
+   "uf_mais_barata": null,
+   "uf_mais_cara": null
+  }
+ ],
+ "serie_nacional": {
+  "GASOLINA": [
+   {
+    "semana": "2025-12-29",
+    "preco": 6.35
+   },
+   {
+    "semana": "2026-01-05",
+    "preco": 6.297
+   },
+   {
+    "semana": "2026-01-12",
+    "preco": 6.33
+   },
+   {
+    "semana": "2026-01-19",
+    "preco": 6.337
+   },
+   {
+    "semana": "2026-01-26",
+    "preco": 6.335
+   },
+   {
+    "semana": "2026-02-02",
+    "preco": 6.322
+   },
+   {
+    "semana": "2026-02-09",
+    "preco": 6.314
+   },
+   {
+    "semana": "2026-02-16",
+    "preco": 6.311
+   },
+   {
+    "semana": "2026-02-23",
+    "preco": 6.3
+   },
+   {
+    "semana": "2026-03-02",
+    "preco": 6.307
+   },
+   {
+    "semana": "2026-03-09",
+    "preco": 6.482
+   },
+   {
+    "semana": "2026-03-16",
+    "preco": 6.668
+   },
+   {
+    "semana": "2026-03-23",
+    "preco": 6.809
+   },
+   {
+    "semana": "2026-03-30",
+    "preco": 6.798
+   },
+   {
+    "semana": "2026-04-06",
+    "preco": 6.795
+   },
+   {
+    "semana": "2026-04-13",
+    "preco": 6.784
+   },
+   {
+    "semana": "2026-04-20",
+    "preco": 6.748
+   },
+   {
+    "semana": "2026-04-27",
+    "preco": 6.706
+   },
+   {
+    "semana": "2026-05-04",
+    "preco": 6.697
+   },
+   {
+    "semana": "2026-05-11",
+    "preco": 6.689
+   },
+   {
+    "semana": "2026-05-18",
+    "preco": 6.668
+   },
+   {
+    "semana": "2026-05-25",
+    "preco": 6.657
+   },
+   {
+    "semana": "2026-06-01",
+    "preco": 6.648
+   },
+   {
+    "semana": "2026-06-08",
+    "preco": 6.657
+   },
+   {
+    "semana": "2026-06-15",
+    "preco": 6.669
+   },
+   {
+    "semana": "2026-06-22",
+    "preco": 6.666
+   },
+   {
+    "semana": "2026-06-29",
+    "preco": 6.65
+   },
+   {
+    "semana": "2026-07-06",
+    "preco": 6.631
+   },
+   {
+    "semana": "2026-07-13",
+    "preco": 6.614
+   },
+   {
+    "semana": "2026-07-20",
+    "preco": 6.603
+   },
+   {
+    "semana": "2026-07-27",
+    "preco": 6.605
+   }
+  ],
+  "ETANOL": [
+   {
+    "semana": "2025-12-29",
+    "preco": 4.667
+   },
+   {
+    "semana": "2026-01-05",
+    "preco": 4.648
+   },
+   {
+    "semana": "2026-01-12",
+    "preco": 4.7
+   },
+   {
+    "semana": "2026-01-19",
+    "preco": 4.736
+   },
+   {
+    "semana": "2026-01-26",
+    "preco": 4.752
+   },
+   {
+    "semana": "2026-02-02",
+    "preco": 4.762
+   },
+   {
+    "semana": "2026-02-09",
+    "preco": 4.772
+   },
+   {
+    "semana": "2026-02-16",
+    "preco": 4.772
+   },
+   {
+    "semana": "2026-02-23",
+    "preco": 4.766
+   },
+   {
+    "semana": "2026-03-02",
+    "preco": 4.757
+   },
+   {
+    "semana": "2026-03-09",
+    "preco": 4.836
+   },
+   {
+    "semana": "2026-03-16",
+    "preco": 4.894
+   },
+   {
+    "semana": "2026-03-23",
+    "preco": 4.93
+   },
+   {
+    "semana": "2026-03-30",
+    "preco": 4.915
+   },
+   {
+    "semana": "2026-04-06",
+    "preco": 4.907
+   },
+   {
+    "semana": "2026-04-13",
+    "preco": 4.904
+   },
+   {
+    "semana": "2026-04-20",
+    "preco": 4.859
+   },
+   {
+    "semana": "2026-04-27",
+    "preco": 4.788
+   },
+   {
+    "semana": "2026-05-04",
+    "preco": 4.704
+   },
+   {
+    "semana": "2026-05-11",
+    "preco": 4.644
+   },
+   {
+    "semana": "2026-05-18",
+    "preco": 4.58
+   },
+   {
+    "semana": "2026-05-25",
+    "preco": 4.525
+   },
+   {
+    "semana": "2026-06-01",
+    "preco": 4.494
+   },
+   {
+    "semana": "2026-06-08",
+    "preco": 4.472
+   },
+   {
+    "semana": "2026-06-15",
+    "preco": 4.45
+   },
+   {
+    "semana": "2026-06-22",
+    "preco": 4.415
+   },
+   {
+    "semana": "2026-06-29",
+    "preco": 4.393
+   },
+   {
+    "semana": "2026-07-06",
+    "preco": 4.364
+   },
+   {
+    "semana": "2026-07-13",
+    "preco": 4.35
+   },
+   {
+    "semana": "2026-07-20",
+    "preco": 4.33
+   },
+   {
+    "semana": "2026-07-27",
+    "preco": 4.303
+   }
+  ],
+  "DIESEL S10": [
+   {
+    "semana": "2025-12-29",
+    "preco": 6.179
+   },
+   {
+    "semana": "2026-01-05",
+    "preco": 6.152
+   },
+   {
+    "semana": "2026-01-12",
+    "preco": 6.164
+   },
+   {
+    "semana": "2026-01-19",
+    "preco": 6.171
+   },
+   {
+    "semana": "2026-01-26",
+    "preco": 6.159
+   },
+   {
+    "semana": "2026-02-02",
+    "preco": 6.166
+   },
+   {
+    "semana": "2026-02-09",
+    "preco": 6.157
+   },
+   {
+    "semana": "2026-02-16",
+    "preco": 6.148
+   },
+   {
+    "semana": "2026-02-23",
+    "preco": 6.139
+   },
+   {
+    "semana": "2026-03-02",
+    "preco": 6.184
+   },
+   {
+    "semana": "2026-03-09",
+    "preco": 6.864
+   },
+   {
+    "semana": "2026-03-16",
+    "preco": 7.343
+   },
+   {
+    "semana": "2026-03-23",
+    "preco": 7.572
+   },
+   {
+    "semana": "2026-03-30",
+    "preco": 7.584
+   },
+   {
+    "semana": "2026-04-06",
+    "preco": 7.584
+   },
+   {
+    "semana": "2026-04-13",
+    "preco": 7.52
+   },
+   {
+    "semana": "2026-04-20",
+    "preco": 7.411
+   },
+   {
+    "semana": "2026-04-27",
+    "preco": 7.304
+   },
+   {
+    "semana": "2026-05-04",
+    "preco": 7.263
+   },
+   {
+    "semana": "2026-05-11",
+    "preco": 7.226
+   },
+   {
+    "semana": "2026-05-18",
+    "preco": 7.192
+   },
+   {
+    "semana": "2026-05-25",
+    "preco": 7.175
+   },
+   {
+    "semana": "2026-06-01",
+    "preco": 7.149
+   },
+   {
+    "semana": "2026-06-08",
+    "preco": 7.136
+   },
+   {
+    "semana": "2026-06-15",
+    "preco": 7.134
+   },
+   {
+    "semana": "2026-06-22",
+    "preco": 7.094
+   },
+   {
+    "semana": "2026-06-29",
+    "preco": 7.071
+   },
+   {
+    "semana": "2026-07-06",
+    "preco": 7.021
+   },
+   {
+    "semana": "2026-07-13",
+    "preco": 6.986
+   },
+   {
+    "semana": "2026-07-20",
+    "preco": 6.998
+   },
+   {
+    "semana": "2026-07-27",
+    "preco": 6.988
+   }
+  ],
+  "GNV": [
+   {
+    "semana": "2025-12-29",
+    "preco": 4.417
+   },
+   {
+    "semana": "2026-01-05",
+    "preco": 4.544
+   },
+   {
+    "semana": "2026-01-12",
+    "preco": 4.549
+   },
+   {
+    "semana": "2026-01-19",
+    "preco": 4.553
+   },
+   {
+    "semana": "2026-01-26",
+    "preco": 4.537
+   },
+   {
+    "semana": "2026-02-02",
+    "preco": 4.627
+   },
+   {
+    "semana": "2026-02-09",
+    "preco": 4.432
+   },
+   {
+    "semana": "2026-02-16",
+    "preco": 4.427
+   },
+   {
+    "semana": "2026-02-23",
+    "preco": 4.451
+   },
+   {
+    "semana": "2026-03-02",
+    "preco": 4.386
+   },
+   {
+    "semana": "2026-03-09",
+    "preco": 4.45
+   },
+   {
+    "semana": "2026-03-16",
+    "preco": 4.467
+   },
+   {
+    "semana": "2026-03-23",
+    "preco": 4.479
+   },
+   {
+    "semana": "2026-03-30",
+    "preco": 4.49
+   },
+   {
+    "semana": "2026-04-06",
+    "preco": 4.494
+   },
+   {
+    "semana": "2026-04-13",
+    "preco": 4.446
+   },
+   {
+    "semana": "2026-04-20",
+    "preco": 4.445
+   },
+   {
+    "semana": "2026-04-27",
+    "preco": 4.446
+   },
+   {
+    "semana": "2026-05-04",
+    "preco": 4.617
+   },
+   {
+    "semana": "2026-05-11",
+    "preco": 4.62
+   },
+   {
+    "semana": "2026-05-18",
+    "preco": 4.638
+   },
+   {
+    "semana": "2026-05-25",
+    "preco": 4.644
+   },
+   {
+    "semana": "2026-06-01",
+    "preco": 4.637
+   },
+   {
+    "semana": "2026-06-08",
+    "preco": 4.61
+   },
+   {
+    "semana": "2026-06-15",
+    "preco": 4.722
+   },
+   {
+    "semana": "2026-06-22",
+    "preco": 4.709
+   },
+   {
+    "semana": "2026-06-29",
+    "preco": 4.714
+   },
+   {
+    "semana": "2026-07-06",
+    "preco": 4.721
+   },
+   {
+    "semana": "2026-07-13",
+    "preco": 4.717
+   },
+   {
+    "semana": "2026-07-20",
+    "preco": 4.723
+   },
+   {
+    "semana": "2026-07-27",
+    "preco": 4.786
+   }
+  ],
+  "GLP": [
+   {
+    "semana": "2025-12-29",
+    "preco": 109.437
+   },
+   {
+    "semana": "2026-01-05",
+    "preco": 111.29
+   },
+   {
+    "semana": "2026-01-12",
+    "preco": 111.474
+   },
+   {
+    "semana": "2026-01-19",
+    "preco": 111.582
+   },
+   {
+    "semana": "2026-01-26",
+    "preco": 111.21
+   },
+   {
+    "semana": "2026-02-02",
+    "preco": 110.861
+   },
+   {
+    "semana": "2026-02-09",
+    "preco": 111.264
+   },
+   {
+    "semana": "2026-02-16",
+    "preco": 111.216
+   },
+   {
+    "semana": "2026-02-23",
+    "preco": 110.951
+   },
+   {
+    "semana": "2026-03-02",
+    "preco": 110.763
+   },
+   {
+    "semana": "2026-03-09",
+    "preco": 111.034
+   },
+   {
+    "semana": "2026-03-16",
+    "preco": 110.9
+   },
+   {
+    "semana": "2026-03-23",
+    "preco": 111.275
+   },
+   {
+    "semana": "2026-03-30",
+    "preco": 111.457
+   },
+   {
+    "semana": "2026-04-06",
+    "preco": 113.067
+   },
+   {
+    "semana": "2026-04-13",
+    "preco": 115.254
+   },
+   {
+    "semana": "2026-04-20",
+    "preco": 115.586
+   },
+   {
+    "semana": "2026-04-27",
+    "preco": 115.882
+   },
+   {
+    "semana": "2026-05-04",
+    "preco": 115.556
+   },
+   {
+    "semana": "2026-05-11",
+    "preco": 115.45
+   },
+   {
+    "semana": "2026-05-18",
+    "preco": 115.461
+   },
+   {
+    "semana": "2026-05-25",
+    "preco": 115.602
+   },
+   {
+    "semana": "2026-06-01",
+    "preco": 115.775
+   },
+   {
+    "semana": "2026-06-08",
+    "preco": 115.759
+   },
+   {
+    "semana": "2026-06-15",
+    "preco": 115.546
+   },
+   {
+    "semana": "2026-06-22",
+    "preco": 115.611
+   },
+   {
+    "semana": "2026-06-29",
+    "preco": 116.732
+   }
+  ]
+ },
+ "por_uf": {
+  "GASOLINA": [
+   {
+    "uf": "AC",
+    "preco": 7.378,
+    "postos": 15
+   },
+   {
+    "uf": "AL",
+    "preco": 6.904,
+    "postos": 63
+   },
+   {
+    "uf": "AM",
+    "preco": 7.382,
+    "postos": 57
+   },
+   {
+    "uf": "AP",
+    "preco": 6.502,
+    "postos": 33
+   },
+   {
+    "uf": "BA",
+    "preco": 7.057,
+    "postos": 275
+   },
+   {
+    "uf": "CE",
+    "preco": 6.951,
+    "postos": 147
+   },
+   {
+    "uf": "DF",
+    "preco": 6.266,
+    "postos": 51
+   },
+   {
+    "uf": "ES",
+    "preco": 6.629,
+    "postos": 120
+   },
+   {
+    "uf": "GO",
+    "preco": 6.664,
+    "postos": 210
+   },
+   {
+    "uf": "MA",
+    "preco": 6.967,
+    "postos": 148
+   },
+   {
+    "uf": "MG",
+    "preco": 6.336,
+    "postos": 586
+   },
+   {
+    "uf": "MS",
+    "preco": 6.585,
+    "postos": 64
+   },
+   {
+    "uf": "MT",
+    "preco": 6.803,
+    "postos": 117
+   },
+   {
+    "uf": "PA",
+    "preco": 6.767,
+    "postos": 138
+   },
+   {
+    "uf": "PB",
+    "preco": 6.563,
+    "postos": 85
+   },
+   {
+    "uf": "PE",
+    "preco": 6.947,
+    "postos": 220
+   },
+   {
+    "uf": "PI",
+    "preco": 6.913,
+    "postos": 78
+   },
+   {
+    "uf": "PR",
+    "preco": 6.656,
+    "postos": 352
+   },
+   {
+    "uf": "RJ",
+    "preco": 6.718,
+    "postos": 426
+   },
+   {
+    "uf": "RN",
+    "preco": 6.889,
+    "postos": 59
+   },
+   {
+    "uf": "RO",
+    "preco": 7.36,
+    "postos": 68
+   },
+   {
+    "uf": "RR",
+    "preco": 7.574,
+    "postos": 15
+   },
+   {
+    "uf": "RS",
+    "preco": 6.309,
+    "postos": 396
+   },
+   {
+    "uf": "SC",
+    "preco": 6.507,
+    "postos": 228
+   },
+   {
+    "uf": "SE",
+    "preco": 7.106,
+    "postos": 42
+   },
+   {
+    "uf": "SP",
+    "preco": 6.436,
+    "postos": 1602
+   },
+   {
+    "uf": "TO",
+    "preco": 7.065,
+    "postos": 36
+   }
+  ],
+  "ETANOL": [
+   {
+    "uf": "AC",
+    "preco": 5.157,
+    "postos": 12
+   },
+   {
+    "uf": "AL",
+    "preco": 5.15,
+    "postos": 57
+   },
+   {
+    "uf": "AM",
+    "preco": 5.121,
+    "postos": 37
+   },
+   {
+    "uf": "AP",
+    "preco": 5.826,
+    "postos": 3
+   },
+   {
+    "uf": "BA",
+    "preco": 4.872,
+    "postos": 250
+   },
+   {
+    "uf": "CE",
+    "preco": 5.222,
+    "postos": 132
+   },
+   {
+    "uf": "DF",
+    "preco": 4.004,
+    "postos": 26
+   },
+   {
+    "uf": "ES",
+    "preco": 4.736,
+    "postos": 91
+   },
+   {
+    "uf": "GO",
+    "preco": 4.15,
+    "postos": 210
+   },
+   {
+    "uf": "MA",
+    "preco": 5.309,
+    "postos": 84
+   },
+   {
+    "uf": "MG",
+    "preco": 4.114,
+    "postos": 566
+   },
+   {
+    "uf": "MS",
+    "preco": 4.029,
+    "postos": 45
+   },
+   {
+    "uf": "MT",
+    "preco": 3.75,
+    "postos": 115
+   },
+   {
+    "uf": "PA",
+    "preco": 5.023,
+    "postos": 68
+   },
+   {
+    "uf": "PB",
+    "preco": 4.828,
+    "postos": 73
+   },
+   {
+    "uf": "PE",
+    "preco": 5.135,
+    "postos": 193
+   },
+   {
+    "uf": "PI",
+    "preco": 4.928,
+    "postos": 60
+   },
+   {
+    "uf": "PR",
+    "preco": 4.212,
+    "postos": 350
+   },
+   {
+    "uf": "RJ",
+    "preco": 4.853,
+    "postos": 365
+   },
+   {
+    "uf": "RN",
+    "preco": 5.481,
+    "postos": 57
+   },
+   {
+    "uf": "RO",
+    "preco": 5.488,
+    "postos": 37
+   },
+   {
+    "uf": "RR",
+    "preco": 5.419,
+    "postos": 8
+   },
+   {
+    "uf": "RS",
+    "preco": 4.755,
+    "postos": 191
+   },
+   {
+    "uf": "SC",
+    "preco": 4.595,
+    "postos": 153
+   },
+   {
+    "uf": "SE",
+    "preco": 5.48,
+    "postos": 27
+   },
+   {
+    "uf": "SP",
+    "preco": 3.777,
+    "postos": 1588
+   },
+   {
+    "uf": "TO",
+    "preco": 5.048,
+    "postos": 28
+   }
+  ],
+  "DIESEL S10": [
+   {
+    "uf": "AC",
+    "preco": 8.061,
+    "postos": 10
+   },
+   {
+    "uf": "AL",
+    "preco": 7.268,
+    "postos": 35
+   },
+   {
+    "uf": "AM",
+    "preco": 7.457,
+    "postos": 41
+   },
+   {
+    "uf": "AP",
+    "preco": 6.941,
+    "postos": 16
+   },
+   {
+    "uf": "BA",
+    "preco": 7.481,
+    "postos": 222
+   },
+   {
+    "uf": "CE",
+    "preco": 7.167,
+    "postos": 141
+   },
+   {
+    "uf": "DF",
+    "preco": 6.94,
+    "postos": 14
+   },
+   {
+    "uf": "ES",
+    "preco": 6.899,
+    "postos": 77
+   },
+   {
+    "uf": "GO",
+    "preco": 6.756,
+    "postos": 176
+   },
+   {
+    "uf": "MA",
+    "preco": 7.159,
+    "postos": 134
+   },
+   {
+    "uf": "MG",
+    "preco": 6.87,
+    "postos": 433
+   },
+   {
+    "uf": "MS",
+    "preco": 6.989,
+    "postos": 40
+   },
+   {
+    "uf": "MT",
+    "preco": 7.005,
+    "postos": 77
+   },
+   {
+    "uf": "PA",
+    "preco": 7.266,
+    "postos": 104
+   },
+   {
+    "uf": "PB",
+    "preco": 7.117,
+    "postos": 68
+   },
+   {
+    "uf": "PE",
+    "preco": 6.892,
+    "postos": 185
+   },
+   {
+    "uf": "PI",
+    "preco": 7.319,
+    "postos": 56
+   },
+   {
+    "uf": "PR",
+    "preco": 6.892,
+    "postos": 261
+   },
+   {
+    "uf": "RJ",
+    "preco": 7.168,
+    "postos": 277
+   },
+   {
+    "uf": "RN",
+    "preco": 7.332,
+    "postos": 53
+   },
+   {
+    "uf": "RO",
+    "preco": 7.326,
+    "postos": 62
+   },
+   {
+    "uf": "RR",
+    "preco": 7.426,
+    "postos": 12
+   },
+   {
+    "uf": "RS",
+    "preco": 6.661,
+    "postos": 278
+   },
+   {
+    "uf": "SC",
+    "preco": 6.858,
+    "postos": 166
+   },
+   {
+    "uf": "SE",
+    "preco": 6.874,
+    "postos": 28
+   },
+   {
+    "uf": "SP",
+    "preco": 6.957,
+    "postos": 1147
+   },
+   {
+    "uf": "TO",
+    "preco": 6.982,
+    "postos": 30
+   }
+  ],
+  "GNV": [
+   {
+    "uf": "AL",
+    "preco": 4.342,
+    "postos": 13
+   },
+   {
+    "uf": "AM",
+    "preco": 4.99,
+    "postos": 2
+   },
+   {
+    "uf": "BA",
+    "preco": 4.477,
+    "postos": 15
+   },
+   {
+    "uf": "CE",
+    "preco": 5.332,
+    "postos": 6
+   },
+   {
+    "uf": "ES",
+    "preco": 4.388,
+    "postos": 14
+   },
+   {
+    "uf": "MG",
+    "preco": 5.241,
+    "postos": 12
+   },
+   {
+    "uf": "MS",
+    "preco": 4.69,
+    "postos": 2
+   },
+   {
+    "uf": "MT",
+    "preco": 3.99,
+    "postos": 4
+   },
+   {
+    "uf": "PB",
+    "preco": 5.164,
+    "postos": 14
+   },
+   {
+    "uf": "PE",
+    "preco": 4.692,
+    "postos": 38
+   },
+   {
+    "uf": "PR",
+    "preco": 4.503,
+    "postos": 6
+   },
+   {
+    "uf": "RJ",
+    "preco": 4.585,
+    "postos": 201
+   },
+   {
+    "uf": "RN",
+    "preco": 5.03,
+    "postos": 8
+   },
+   {
+    "uf": "RS",
+    "preco": 4.939,
+    "postos": 27
+   },
+   {
+    "uf": "SC",
+    "preco": 4.823,
+    "postos": 32
+   },
+   {
+    "uf": "SE",
+    "preco": 4.854,
+    "postos": 7
+   },
+   {
+    "uf": "SP",
+    "preco": 5.105,
+    "postos": 65
+   }
+  ],
+  "GLP": []
+ },
+ "municipios_gasolina": {
+  "mais_caros": [
+   {
+    "municipio": "PARINTINS",
+    "uf": "AM",
+    "preco": 8.99,
+    "postos": 7
+   },
+   {
+    "municipio": "CODO",
+    "uf": "MA",
+    "preco": 7.76,
+    "postos": 7
+   },
+   {
+    "municipio": "LIVRAMENTO DE NOSSA SENHORA",
+    "uf": "BA",
+    "preco": 7.726,
+    "postos": 7
+   },
+   {
+    "municipio": "DELMIRO GOUVEIA",
+    "uf": "AL",
+    "preco": 7.612,
+    "postos": 10
+   },
+   {
+    "municipio": "CAETITE",
+    "uf": "BA",
+    "preco": 7.59,
+    "postos": 8
+   },
+   {
+    "municipio": "ARARIPINA",
+    "uf": "PE",
+    "preco": 7.581,
+    "postos": 10
+   },
+   {
+    "municipio": "BOA VISTA",
+    "uf": "RR",
+    "preco": 7.574,
+    "postos": 15
+   },
+   {
+    "municipio": "PETROLINA",
+    "uf": "PE",
+    "preco": 7.534,
+    "postos": 18
+   },
+   {
+    "municipio": "BRUMADO",
+    "uf": "BA",
+    "preco": 7.533,
+    "postos": 13
+   },
+   {
+    "municipio": "ITAPIPOCA",
+    "uf": "CE",
+    "preco": 7.493,
+    "postos": 10
+   }
+  ],
+  "mais_baratos": [
+   {
+    "municipio": "NOVO HAMBURGO",
+    "uf": "RS",
+    "preco": 5.919,
+    "postos": 16
+   },
+   {
+    "municipio": "SAPUCAIA DO SUL",
+    "uf": "RS",
+    "preco": 5.931,
+    "postos": 8
+   },
+   {
+    "municipio": "ESTEIO",
+    "uf": "RS",
+    "preco": 5.956,
+    "postos": 9
+   },
+   {
+    "municipio": "CONTAGEM",
+    "uf": "MG",
+    "preco": 5.966,
+    "postos": 27
+   },
+   {
+    "municipio": "SAPIRANGA",
+    "uf": "RS",
+    "preco": 5.978,
+    "postos": 8
+   },
+   {
+    "municipio": "SAO LEOPOLDO",
+    "uf": "RS",
+    "preco": 5.998,
+    "postos": 13
+   },
+   {
+    "municipio": "SABARA",
+    "uf": "MG",
+    "preco": 6.009,
+    "postos": 8
+   },
+   {
+    "municipio": "FORMOSA",
+    "uf": "GO",
+    "preco": 6.015,
+    "postos": 6
+   },
+   {
+    "municipio": "BETIM",
+    "uf": "MG",
+    "preco": 6.021,
+    "postos": 14
+   },
+   {
+    "municipio": "TAUBATE",
+    "uf": "SP",
+    "preco": 6.029,
+    "postos": 17
+   }
+  ]
+ },
+ "qualidade": [
+  {
+   "arquivo": "2026-01-diesel-gnv",
+   "linhas_lidas": 20425,
+   "linhas_validas": 20425,
+   "regras": [
+    {
+     "regra": "preco_nulo",
+     "descricao": "Preço de venda vazio ou ilegível",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "data_invalida",
+     "descricao": "Data da coleta vazia, ilegível ou no futuro",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "uf_invalida",
+     "descricao": "Sigla de estado que não existe",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "produto_desconhecido",
+     "descricao": "Produto fora da lista conhecida",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "preco_fora_da_faixa",
+     "descricao": "Preço implausível para o produto (provável erro de digitação)",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "duplicado",
+     "descricao": "Mesmo posto, produto e dia repetidos",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "cnpj_invalido",
+     "descricao": "CNPJ com dígito verificador errado (mantido, só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    },
+    {
+     "regra": "compra_maior_que_venda",
+     "descricao": "Posto comprou mais caro do que vende (só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    }
+   ],
+   "aprovado": true,
+   "motivo": "",
+   "taxa_descarte": 0.0,
+   "processado_em": "2026-12-15T09:21:30"
+  },
+  {
+   "arquivo": "2026-01-gasolina-etanol",
+   "linhas_lidas": 45234,
+   "linhas_validas": 45234,
+   "regras": [
+    {
+     "regra": "preco_nulo",
+     "descricao": "Preço de venda vazio ou ilegível",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "data_invalida",
+     "descricao": "Data da coleta vazia, ilegível ou no futuro",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "uf_invalida",
+     "descricao": "Sigla de estado que não existe",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "produto_desconhecido",
+     "descricao": "Produto fora da lista conhecida",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "preco_fora_da_faixa",
+     "descricao": "Preço implausível para o produto (provável erro de digitação)",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "duplicado",
+     "descricao": "Mesmo posto, produto e dia repetidos",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "cnpj_invalido",
+     "descricao": "CNPJ com dígito verificador errado (mantido, só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    },
+    {
+     "regra": "compra_maior_que_venda",
+     "descricao": "Posto comprou mais caro do que vende (só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    }
+   ],
+   "aprovado": true,
+   "motivo": "",
+   "taxa_descarte": 0.0,
+   "processado_em": "2026-12-15T09:21:40"
+  },
+  {
+   "arquivo": "2026-01-glp",
+   "linhas_lidas": 12561,
+   "linhas_validas": 12561,
+   "regras": [
+    {
+     "regra": "preco_nulo",
+     "descricao": "Preço de venda vazio ou ilegível",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "data_invalida",
+     "descricao": "Data da coleta vazia, ilegível ou no futuro",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "uf_invalida",
+     "descricao": "Sigla de estado que não existe",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "produto_desconhecido",
+     "descricao": "Produto fora da lista conhecida",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "preco_fora_da_faixa",
+     "descricao": "Preço implausível para o produto (provável erro de digitação)",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "duplicado",
+     "descricao": "Mesmo posto, produto e dia repetidos",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "cnpj_invalido",
+     "descricao": "CNPJ com dígito verificador errado (mantido, só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    },
+    {
+     "regra": "compra_maior_que_venda",
+     "descricao": "Posto comprou mais caro do que vende (só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    }
+   ],
+   "aprovado": true,
+   "motivo": "",
+   "taxa_descarte": 0.0,
+   "processado_em": "2026-12-15T09:21:43"
+  },
+  {
+   "arquivo": "2026-02-diesel-gnv",
+   "linhas_lidas": 20089,
+   "linhas_validas": 20087,
+   "regras": [
+    {
+     "regra": "preco_nulo",
+     "descricao": "Preço de venda vazio ou ilegível",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "data_invalida",
+     "descricao": "Data da coleta vazia, ilegível ou no futuro",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "uf_invalida",
+     "descricao": "Sigla de estado que não existe",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "produto_desconhecido",
+     "descricao": "Produto fora da lista conhecida",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "preco_fora_da_faixa",
+     "descricao": "Preço implausível para o produto (provável erro de digitação)",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "duplicado",
+     "descricao": "Mesmo posto, produto e dia repetidos",
+     "tipo": "descarte",
+     "falhas": 2
+    },
+    {
+     "regra": "cnpj_invalido",
+     "descricao": "CNPJ com dígito verificador errado (mantido, só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    },
+    {
+     "regra": "compra_maior_que_venda",
+     "descricao": "Posto comprou mais caro do que vende (só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    }
+   ],
+   "aprovado": true,
+   "motivo": "",
+   "taxa_descarte": 0.0001,
+   "processado_em": "2026-12-15T09:21:48"
+  },
+  {
+   "arquivo": "2026-02-gasolina-etanol",
+   "linhas_lidas": 44931,
+   "linhas_validas": 44927,
+   "regras": [
+    {
+     "regra": "preco_nulo",
+     "descricao": "Preço de venda vazio ou ilegível",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "data_invalida",
+     "descricao": "Data da coleta vazia, ilegível ou no futuro",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "uf_invalida",
+     "descricao": "Sigla de estado que não existe",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "produto_desconhecido",
+     "descricao": "Produto fora da lista conhecida",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "preco_fora_da_faixa",
+     "descricao": "Preço implausível para o produto (provável erro de digitação)",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "duplicado",
+     "descricao": "Mesmo posto, produto e dia repetidos",
+     "tipo": "descarte",
+     "falhas": 4
+    },
+    {
+     "regra": "cnpj_invalido",
+     "descricao": "CNPJ com dígito verificador errado (mantido, só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    },
+    {
+     "regra": "compra_maior_que_venda",
+     "descricao": "Posto comprou mais caro do que vende (só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    }
+   ],
+   "aprovado": true,
+   "motivo": "",
+   "taxa_descarte": 9e-05,
+   "processado_em": "2026-12-15T09:21:59"
+  },
+  {
+   "arquivo": "2026-02-glp",
+   "linhas_lidas": 12609,
+   "linhas_validas": 12609,
+   "regras": [
+    {
+     "regra": "preco_nulo",
+     "descricao": "Preço de venda vazio ou ilegível",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "data_invalida",
+     "descricao": "Data da coleta vazia, ilegível ou no futuro",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "uf_invalida",
+     "descricao": "Sigla de estado que não existe",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "produto_desconhecido",
+     "descricao": "Produto fora da lista conhecida",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "preco_fora_da_faixa",
+     "descricao": "Preço implausível para o produto (provável erro de digitação)",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "duplicado",
+     "descricao": "Mesmo posto, produto e dia repetidos",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "cnpj_invalido",
+     "descricao": "CNPJ com dígito verificador errado (mantido, só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    },
+    {
+     "regra": "compra_maior_que_venda",
+     "descricao": "Posto comprou mais caro do que vende (só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    }
+   ],
+   "aprovado": true,
+   "motivo": "",
+   "taxa_descarte": 0.0,
+   "processado_em": "2026-12-15T09:22:02"
+  },
+  {
+   "arquivo": "2026-03-diesel-gnv",
+   "linhas_lidas": 23775,
+   "linhas_validas": 23775,
+   "regras": [
+    {
+     "regra": "preco_nulo",
+     "descricao": "Preço de venda vazio ou ilegível",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "data_invalida",
+     "descricao": "Data da coleta vazia, ilegível ou no futuro",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "uf_invalida",
+     "descricao": "Sigla de estado que não existe",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "produto_desconhecido",
+     "descricao": "Produto fora da lista conhecida",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "preco_fora_da_faixa",
+     "descricao": "Preço implausível para o produto (provável erro de digitação)",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "duplicado",
+     "descricao": "Mesmo posto, produto e dia repetidos",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "cnpj_invalido",
+     "descricao": "CNPJ com dígito verificador errado (mantido, só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    },
+    {
+     "regra": "compra_maior_que_venda",
+     "descricao": "Posto comprou mais caro do que vende (só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    }
+   ],
+   "aprovado": true,
+   "motivo": "",
+   "taxa_descarte": 0.0,
+   "processado_em": "2026-12-15T09:22:08"
+  },
+  {
+   "arquivo": "2026-03-gasolina-etanol",
+   "linhas_lidas": 53388,
+   "linhas_validas": 53388,
+   "regras": [
+    {
+     "regra": "preco_nulo",
+     "descricao": "Preço de venda vazio ou ilegível",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "data_invalida",
+     "descricao": "Data da coleta vazia, ilegível ou no futuro",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "uf_invalida",
+     "descricao": "Sigla de estado que não existe",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "produto_desconhecido",
+     "descricao": "Produto fora da lista conhecida",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "preco_fora_da_faixa",
+     "descricao": "Preço implausível para o produto (provável erro de digitação)",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "duplicado",
+     "descricao": "Mesmo posto, produto e dia repetidos",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "cnpj_invalido",
+     "descricao": "CNPJ com dígito verificador errado (mantido, só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    },
+    {
+     "regra": "compra_maior_que_venda",
+     "descricao": "Posto comprou mais caro do que vende (só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    }
+   ],
+   "aprovado": true,
+   "motivo": "",
+   "taxa_descarte": 0.0,
+   "processado_em": "2026-12-15T09:22:20"
+  },
+  {
+   "arquivo": "2026-03-glp",
+   "linhas_lidas": 14461,
+   "linhas_validas": 14461,
+   "regras": [
+    {
+     "regra": "preco_nulo",
+     "descricao": "Preço de venda vazio ou ilegível",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "data_invalida",
+     "descricao": "Data da coleta vazia, ilegível ou no futuro",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "uf_invalida",
+     "descricao": "Sigla de estado que não existe",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "produto_desconhecido",
+     "descricao": "Produto fora da lista conhecida",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "preco_fora_da_faixa",
+     "descricao": "Preço implausível para o produto (provável erro de digitação)",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "duplicado",
+     "descricao": "Mesmo posto, produto e dia repetidos",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "cnpj_invalido",
+     "descricao": "CNPJ com dígito verificador errado (mantido, só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    },
+    {
+     "regra": "compra_maior_que_venda",
+     "descricao": "Posto comprou mais caro do que vende (só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    }
+   ],
+   "aprovado": true,
+   "motivo": "",
+   "taxa_descarte": 0.0,
+   "processado_em": "2026-12-15T09:22:24"
+  },
+  {
+   "arquivo": "2026-04-diesel-gnv",
+   "linhas_lidas": 21759,
+   "linhas_validas": 21759,
+   "regras": [
+    {
+     "regra": "preco_nulo",
+     "descricao": "Preço de venda vazio ou ilegível",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "data_invalida",
+     "descricao": "Data da coleta vazia, ilegível ou no futuro",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "uf_invalida",
+     "descricao": "Sigla de estado que não existe",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "produto_desconhecido",
+     "descricao": "Produto fora da lista conhecida",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "preco_fora_da_faixa",
+     "descricao": "Preço implausível para o produto (provável erro de digitação)",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "duplicado",
+     "descricao": "Mesmo posto, produto e dia repetidos",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "cnpj_invalido",
+     "descricao": "CNPJ com dígito verificador errado (mantido, só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    },
+    {
+     "regra": "compra_maior_que_venda",
+     "descricao": "Posto comprou mais caro do que vende (só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    }
+   ],
+   "aprovado": true,
+   "motivo": "",
+   "taxa_descarte": 0.0,
+   "processado_em": "2026-12-15T09:22:29"
+  },
+  {
+   "arquivo": "2026-04-gasolina-etanol",
+   "linhas_lidas": 48319,
+   "linhas_validas": 48319,
+   "regras": [
+    {
+     "regra": "preco_nulo",
+     "descricao": "Preço de venda vazio ou ilegível",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "data_invalida",
+     "descricao": "Data da coleta vazia, ilegível ou no futuro",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "uf_invalida",
+     "descricao": "Sigla de estado que não existe",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "produto_desconhecido",
+     "descricao": "Produto fora da lista conhecida",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "preco_fora_da_faixa",
+     "descricao": "Preço implausível para o produto (provável erro de digitação)",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "duplicado",
+     "descricao": "Mesmo posto, produto e dia repetidos",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "cnpj_invalido",
+     "descricao": "CNPJ com dígito verificador errado (mantido, só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    },
+    {
+     "regra": "compra_maior_que_venda",
+     "descricao": "Posto comprou mais caro do que vende (só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    }
+   ],
+   "aprovado": true,
+   "motivo": "",
+   "taxa_descarte": 0.0,
+   "processado_em": "2026-12-15T09:22:40"
+  },
+  {
+   "arquivo": "2026-04-glp",
+   "linhas_lidas": 13316,
+   "linhas_validas": 13316,
+   "regras": [
+    {
+     "regra": "preco_nulo",
+     "descricao": "Preço de venda vazio ou ilegível",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "data_invalida",
+     "descricao": "Data da coleta vazia, ilegível ou no futuro",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "uf_invalida",
+     "descricao": "Sigla de estado que não existe",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "produto_desconhecido",
+     "descricao": "Produto fora da lista conhecida",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "preco_fora_da_faixa",
+     "descricao": "Preço implausível para o produto (provável erro de digitação)",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "duplicado",
+     "descricao": "Mesmo posto, produto e dia repetidos",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "cnpj_invalido",
+     "descricao": "CNPJ com dígito verificador errado (mantido, só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    },
+    {
+     "regra": "compra_maior_que_venda",
+     "descricao": "Posto comprou mais caro do que vende (só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    }
+   ],
+   "aprovado": true,
+   "motivo": "",
+   "taxa_descarte": 0.0,
+   "processado_em": "2026-12-15T09:22:44"
+  },
+  {
+   "arquivo": "2026-05-diesel-gnv",
+   "linhas_lidas": 20900,
+   "linhas_validas": 20900,
+   "regras": [
+    {
+     "regra": "preco_nulo",
+     "descricao": "Preço de venda vazio ou ilegível",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "data_invalida",
+     "descricao": "Data da coleta vazia, ilegível ou no futuro",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "uf_invalida",
+     "descricao": "Sigla de estado que não existe",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "produto_desconhecido",
+     "descricao": "Produto fora da lista conhecida",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "preco_fora_da_faixa",
+     "descricao": "Preço implausível para o produto (provável erro de digitação)",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "duplicado",
+     "descricao": "Mesmo posto, produto e dia repetidos",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "cnpj_invalido",
+     "descricao": "CNPJ com dígito verificador errado (mantido, só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    },
+    {
+     "regra": "compra_maior_que_venda",
+     "descricao": "Posto comprou mais caro do que vende (só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    }
+   ],
+   "aprovado": true,
+   "motivo": "",
+   "taxa_descarte": 0.0,
+   "processado_em": "2026-12-15T09:22:49"
+  },
+  {
+   "arquivo": "2026-05-gasolina-etanol",
+   "linhas_lidas": 45723,
+   "linhas_validas": 45723,
+   "regras": [
+    {
+     "regra": "preco_nulo",
+     "descricao": "Preço de venda vazio ou ilegível",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "data_invalida",
+     "descricao": "Data da coleta vazia, ilegível ou no futuro",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "uf_invalida",
+     "descricao": "Sigla de estado que não existe",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "produto_desconhecido",
+     "descricao": "Produto fora da lista conhecida",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "preco_fora_da_faixa",
+     "descricao": "Preço implausível para o produto (provável erro de digitação)",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "duplicado",
+     "descricao": "Mesmo posto, produto e dia repetidos",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "cnpj_invalido",
+     "descricao": "CNPJ com dígito verificador errado (mantido, só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    },
+    {
+     "regra": "compra_maior_que_venda",
+     "descricao": "Posto comprou mais caro do que vende (só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    }
+   ],
+   "aprovado": true,
+   "motivo": "",
+   "taxa_descarte": 0.0,
+   "processado_em": "2026-12-15T09:22:59"
+  },
+  {
+   "arquivo": "2026-05-glp",
+   "linhas_lidas": 12603,
+   "linhas_validas": 12603,
+   "regras": [
+    {
+     "regra": "preco_nulo",
+     "descricao": "Preço de venda vazio ou ilegível",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "data_invalida",
+     "descricao": "Data da coleta vazia, ilegível ou no futuro",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "uf_invalida",
+     "descricao": "Sigla de estado que não existe",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "produto_desconhecido",
+     "descricao": "Produto fora da lista conhecida",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "preco_fora_da_faixa",
+     "descricao": "Preço implausível para o produto (provável erro de digitação)",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "duplicado",
+     "descricao": "Mesmo posto, produto e dia repetidos",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "cnpj_invalido",
+     "descricao": "CNPJ com dígito verificador errado (mantido, só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    },
+    {
+     "regra": "compra_maior_que_venda",
+     "descricao": "Posto comprou mais caro do que vende (só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    }
+   ],
+   "aprovado": true,
+   "motivo": "",
+   "taxa_descarte": 0.0,
+   "processado_em": "2026-12-15T09:23:02"
+  },
+  {
+   "arquivo": "2026-06-diesel-gnv",
+   "linhas_lidas": 24421,
+   "linhas_validas": 24421,
+   "regras": [
+    {
+     "regra": "preco_nulo",
+     "descricao": "Preço de venda vazio ou ilegível",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "data_invalida",
+     "descricao": "Data da coleta vazia, ilegível ou no futuro",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "uf_invalida",
+     "descricao": "Sigla de estado que não existe",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "produto_desconhecido",
+     "descricao": "Produto fora da lista conhecida",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "preco_fora_da_faixa",
+     "descricao": "Preço implausível para o produto (provável erro de digitação)",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "duplicado",
+     "descricao": "Mesmo posto, produto e dia repetidos",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "cnpj_invalido",
+     "descricao": "CNPJ com dígito verificador errado (mantido, só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    },
+    {
+     "regra": "compra_maior_que_venda",
+     "descricao": "Posto comprou mais caro do que vende (só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    }
+   ],
+   "aprovado": true,
+   "motivo": "",
+   "taxa_descarte": 0.0,
+   "processado_em": "2026-12-15T09:23:08"
+  },
+  {
+   "arquivo": "2026-06-gasolina-etanol",
+   "linhas_lidas": 53454,
+   "linhas_validas": 53454,
+   "regras": [
+    {
+     "regra": "preco_nulo",
+     "descricao": "Preço de venda vazio ou ilegível",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "data_invalida",
+     "descricao": "Data da coleta vazia, ilegível ou no futuro",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "uf_invalida",
+     "descricao": "Sigla de estado que não existe",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "produto_desconhecido",
+     "descricao": "Produto fora da lista conhecida",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "preco_fora_da_faixa",
+     "descricao": "Preço implausível para o produto (provável erro de digitação)",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "duplicado",
+     "descricao": "Mesmo posto, produto e dia repetidos",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "cnpj_invalido",
+     "descricao": "CNPJ com dígito verificador errado (mantido, só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    },
+    {
+     "regra": "compra_maior_que_venda",
+     "descricao": "Posto comprou mais caro do que vende (só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    }
+   ],
+   "aprovado": true,
+   "motivo": "",
+   "taxa_descarte": 0.0,
+   "processado_em": "2026-12-15T09:23:21"
+  },
+  {
+   "arquivo": "2026-06-glp",
+   "linhas_lidas": 14637,
+   "linhas_validas": 14637,
+   "regras": [
+    {
+     "regra": "preco_nulo",
+     "descricao": "Preço de venda vazio ou ilegível",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "data_invalida",
+     "descricao": "Data da coleta vazia, ilegível ou no futuro",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "uf_invalida",
+     "descricao": "Sigla de estado que não existe",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "produto_desconhecido",
+     "descricao": "Produto fora da lista conhecida",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "preco_fora_da_faixa",
+     "descricao": "Preço implausível para o produto (provável erro de digitação)",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "duplicado",
+     "descricao": "Mesmo posto, produto e dia repetidos",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "cnpj_invalido",
+     "descricao": "CNPJ com dígito verificador errado (mantido, só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    },
+    {
+     "regra": "compra_maior_que_venda",
+     "descricao": "Posto comprou mais caro do que vende (só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    }
+   ],
+   "aprovado": true,
+   "motivo": "",
+   "taxa_descarte": 0.0,
+   "processado_em": "2026-12-15T09:23:24"
+  },
+  {
+   "arquivo": "2026-07-diesel-gnv",
+   "linhas_lidas": 22625,
+   "linhas_validas": 22625,
+   "regras": [
+    {
+     "regra": "preco_nulo",
+     "descricao": "Preço de venda vazio ou ilegível",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "data_invalida",
+     "descricao": "Data da coleta vazia, ilegível ou no futuro",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "uf_invalida",
+     "descricao": "Sigla de estado que não existe",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "produto_desconhecido",
+     "descricao": "Produto fora da lista conhecida",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "preco_fora_da_faixa",
+     "descricao": "Preço implausível para o produto (provável erro de digitação)",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "duplicado",
+     "descricao": "Mesmo posto, produto e dia repetidos",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "cnpj_invalido",
+     "descricao": "CNPJ com dígito verificador errado (mantido, só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    },
+    {
+     "regra": "compra_maior_que_venda",
+     "descricao": "Posto comprou mais caro do que vende (só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    }
+   ],
+   "aprovado": true,
+   "motivo": "",
+   "taxa_descarte": 0.0,
+   "processado_em": "2026-12-15T09:23:30"
+  },
+  {
+   "arquivo": "2026-07-gasolina-etanol",
+   "linhas_lidas": 49424,
+   "linhas_validas": 49424,
+   "regras": [
+    {
+     "regra": "preco_nulo",
+     "descricao": "Preço de venda vazio ou ilegível",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "data_invalida",
+     "descricao": "Data da coleta vazia, ilegível ou no futuro",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "uf_invalida",
+     "descricao": "Sigla de estado que não existe",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "produto_desconhecido",
+     "descricao": "Produto fora da lista conhecida",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "preco_fora_da_faixa",
+     "descricao": "Preço implausível para o produto (provável erro de digitação)",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "duplicado",
+     "descricao": "Mesmo posto, produto e dia repetidos",
+     "tipo": "descarte",
+     "falhas": 0
+    },
+    {
+     "regra": "cnpj_invalido",
+     "descricao": "CNPJ com dígito verificador errado (mantido, só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    },
+    {
+     "regra": "compra_maior_que_venda",
+     "descricao": "Posto comprou mais caro do que vende (só aviso)",
+     "tipo": "aviso",
+     "falhas": 0
+    }
+   ],
+   "aprovado": true,
+   "motivo": "",
+   "taxa_descarte": 0.0,
+   "processado_em": "2026-12-15T09:23:41"
+  }
+ ]
+}

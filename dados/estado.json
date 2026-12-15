@@ -1,0 +1,102 @@
+{
+ "2026-01-diesel-gnv": {
+  "sha256": "ed0c31554dc8d9c797d32e87d680e3c0e34ce0df65ef132714a2e47d5192c20f",
+  "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/01-dados-abertos-precos-diesel-gnv.csv",
+  "processado_em": "2026-12-15T09:21:30"
+ },
+ "2026-01-gasolina-etanol": {
+  "sha256": "61f0af8de0a63bb8c83bbe2b56db7d87e21155595e3795919b5bf78f231cd685",
+  "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/01-dados-abertos-precos-gasolina-etanol.csv",
+  "processado_em": "2026-12-15T09:21:40"
+ },
+ "2026-01-glp": {
+  "sha256": "a3a209db98c76c0504ee207d9d2d15beb59cac193b7f0d29a7b1a32780351838",
+  "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/01-dados-abertos-precos-glp.csv",
+  "processado_em": "2026-12-15T09:21:43"
+ },
+ "2026-02-diesel-gnv": {
+  "sha256": "c7b3fa898528cde988130dad6e5f3eb811bd0abdc3905f7bf94d276a32e2caec",
+  "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/02-dados-abertos-precos-diesel-gnv.csv",
+  "processado_em": "2026-12-15T09:21:48"
+ },
+ "2026-02-gasolina-etanol": {
+  "sha256": "acf24035d34d81e0301fd0d3212329c9956fb64828fd70913afb1665bca62904",
+  "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/02-cados-abertos-preco-gasolina-etanol.csv",
+  "processado_em": "2026-12-15T09:21:59"
+ },
+ "2026-02-glp": {
+  "sha256": "7a7bf0342aedc5969eb49d689ef4dc8a13f9697772ff19a89d966ca081d7d346",
+  "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/02-dados-abertos-precos-glp.csv",
+  "processado_em": "2026-12-15T09:22:02"
+ },
+ "2026-03-diesel-gnv": {
+  "sha256": "de0b6b285bbf3d2f2704519eda40b75056345e5525cd993f325c4f9ae408a25c",
+  "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/03-dados-abertos-precos-diesel-gnv.csv",
+  "processado_em": "2026-12-15T09:22:08"
+ },
+ "2026-03-gasolina-etanol": {
+  "sha256": "cb44c7191f8c37a1df45fc89d711d5a2f89298792e41fe9fe70bb9ce9f5ef35a",
+  "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/03-dados-abertos-precos-gasolina-etanol.csv",
+  "processado_em": "2026-12-15T09:22:20"
+ },
+ "2026-03-glp": {
+  "sha256": "7d22805f16227a48e7013c0abd2de79ea3b9482b6a45b56a894bf5c791cb92ed",
+  "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/03-dados-abertos-precos-glp.csv",
+  "processado_em": "2026-12-15T09:22:24"
+ },
+ "2026-04-diesel-gnv": {
+  "sha256": "06a7dede5e6eab72117e387e6520d6c3bca1e7ea66c92d3ad780d3f4099d9dde",
+  "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/04-dados-abertos-precos-diesel-gnv",
+  "processado_em": "2026-12-15T09:22:29"
+ },
+ "2026-04-gasolina-etanol": {
+  "sha256": "9468de6403340878f674cac70730bd390dc8053fdc3774c4505e66187dd15aae",
+  "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/04-dados-abertos-precos-gasolina-etanol",
+  "processado_em": "2026-12-15T09:22:40"
+ },
+ "2026-04-glp": {
+  "sha256": "c365f240994e4a09d2fa9c5a7453c7e6ee67a210a8e90fbf5ef3f06cc8c99f90",
+  "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/04-dados-abertos-precos-glp",
+  "processado_em": "2026-12-15T09:22:44"
+ },
+ "2026-05-diesel-gnv": {
+  "sha256": "07dd058e4cf7000b7508ee7543fd9af3429496cc1f8f461945bcfc1da68ff412",
+  "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/05-dados-abertos-precos-diesel-gnv.csv",
+  "processado_em": "2026-12-15T09:22:49"
+ },
+ "2026-05-gasolina-etanol": {
+  "sha256": "ef85e71ede12bc15e67e7de62f23cd28ade56635b249e90bd1a79372a3b9c856",
+  "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/05-dados-abertos-precos-gasolina-etanol.csv",
+  "processado_em": "2026-12-15T09:22:59"
+ },
+ "2026-05-glp": {
+  "sha256": "9b1711b5fc4500dccb3454bf4cbef8bd5f8aa32b551f448cac5ec6a07d26aeb1",
+  "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/05-dados-abertos-precos-glp.csv",
+  "processado_em": "2026-12-15T09:23:03"
+ },
+ "2026-06-diesel-gnv": {
+  "sha256": "e4d85caa3f4521df3d8d567fb21e240f034a6195b8ed80cf58d0bb894208ca36",
+  "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/06-dados-abertos-precos-2026-06-diesel-gnv.csv",
+  "processado_em": "2026-12-15T09:23:08"
+ },
+ "2026-06-gasolina-etanol": {
+  "sha256": "503108534947b5ad86ceabcab3ae4f3ef8bc6df0dba5b3b41e20de6bb375462b",
+  "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/06-dados-abertos-precos-2026-06-gasolina-etanol.csv",
+  "processado_em": "2026-12-15T09:23:21"
+ },
+ "2026-06-glp": {
+  "sha256": "e63726efd67b1fd31320226637daf7de7c47d2dc0b9bd9e483810726cf8901e9",
+  "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/06-dados-abertos-precos-2026-06-glp.csv",
+  "processado_em": "2026-12-15T09:23:24"
+ },
+ "2026-07-diesel-gnv": {
+  "sha256": "c33be03fbdbfa8e18a2b60a7100ccb120c11f358d8f50f5e9130d1fe3803b00c",
+  "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/07-dados-abertos-precos-diesel-gnv.csv",
+  "processado_em": "2026-12-15T09:23:30"
+ },
+ "2026-07-gasolina-etanol": {
+  "sha256": "89b074d680a28e76a3183bd9df1bf3ad146d99a37a2df88dd2c92e80c96688a9",
+  "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/07-dados-abertos-precos-gasolina-etanol.csv",
+  "processado_em": "2026-12-15T09:23:41"
+ }
+}
